@@ -25,7 +25,7 @@ export default function Home() {
       name: "Confeitaria Toque Doce",
       category: "Confeitaria",
       image: toqueDoceImage,
-      address: "Alameda dos Contadores, 80",
+      address: "Alameda dos Contadores, 80, Vila Bancária, São Paulo",
       phone: "(11) 2717-1360",
       hours: [
         { day: "Segunda a Sexta", time: "10:00 - 18:00" },

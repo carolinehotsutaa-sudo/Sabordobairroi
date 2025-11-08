@@ -147,7 +147,7 @@ export default function Contato() {
                   <div>
                     <h3 className="text-lg font-semibold mb-1">Telefone</h3>
                     <p className="text-muted-foreground">
-                      (11) 99999-9999
+                      (11) 99478-2731
                     </p>
                   </div>
                 </div>

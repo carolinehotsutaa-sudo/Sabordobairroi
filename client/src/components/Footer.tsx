@@ -32,7 +32,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 pt-8 border-t text-center text-muted-foreground flex items-center justify-center gap-2">
-          <span>© 2024 Sabor do Bairro. Feito com</span>
+          <span>© 2025 Sabor do Bairro. Feito com</span>
           <Heart className="w-4 h-4 text-primary fill-primary" />
           <span>para nossa comunidade.</span>
         </div>
