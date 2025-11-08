@@ -11,6 +11,7 @@ export interface BusinessCardProps {
   address: string;
   phone: string;
   hours: Array<{ day: string; time: string }>;
+  menuImages?: string[];
 }
 
 export default function BusinessCard({ 
@@ -19,7 +20,8 @@ export default function BusinessCard({
   image, 
   address, 
   phone, 
-  hours 
+  hours,
+  menuImages 
 }: BusinessCardProps) {
   return (
     <Card className="overflow-hidden hover-elevate" data-testid={`card-business-${name.toLowerCase().replace(/\s/g, "-")}`}>
@@ -73,6 +75,23 @@ export default function BusinessCard({
             </div>
           </div>
         </div>
+
+        {menuImages && menuImages.length > 0 && (
+          <div>
+            <h4 className="text-sm font-semibold mb-3">Destaques do Cardápio</h4>
+            <div className="grid grid-cols-2 gap-2">
+              {menuImages.map((img, index) => (
+                <div key={index} className="aspect-[3/4] overflow-hidden rounded-md">
+                  <img 
+                    src={img} 
+                    alt={`Produto ${index + 1}`}
+                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         <Button 
           className="w-full" 

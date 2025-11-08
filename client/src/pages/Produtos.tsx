@@ -3,6 +3,10 @@ import { Badge } from "@/components/ui/badge";
 import { useState } from "react";
 import morameyImage from "@assets/image_1762611886418.png";
 import toqueDoceImage from "@assets/image_1762612170724.png";
+import menuImage1 from "@assets/image_1762612903491.png";
+import menuImage2 from "@assets/image_1762612927244.png";
+import menuImage3 from "@assets/image_1762612944241.png";
+import menuImage4 from "@assets/image_1762612965110.png";
 
 export default function Produtos() {
   const [selectedCategory, setSelectedCategory] = useState<string>("Todos");
@@ -32,7 +36,8 @@ export default function Produtos() {
         { day: "Segunda a Sexta", time: "10:00 - 18:00" },
         { day: "Sábado", time: "Fechado" },
         { day: "Domingo", time: "Fechado" }
-      ]
+      ],
+      menuImages: [menuImage1, menuImage2, menuImage3, menuImage4]
     }
   ];
 
