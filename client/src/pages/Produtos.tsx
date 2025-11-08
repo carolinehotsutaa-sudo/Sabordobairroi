@@ -7,6 +7,10 @@ import menuImage1 from "@assets/image_1762612903491.png";
 import menuImage2 from "@assets/image_1762612927244.png";
 import menuImage3 from "@assets/image_1762612944241.png";
 import menuImage4 from "@assets/image_1762612965110.png";
+import morameyMenu1 from "@assets/image_1762613113664.png";
+import morameyMenu2 from "@assets/image_1762613139361.png";
+import morameyMenu3 from "@assets/image_1762613150659.png";
+import morameyMenu4 from "@assets/image_1762613194158.png";
 
 export default function Produtos() {
   const [selectedCategory, setSelectedCategory] = useState<string>("Todos");
@@ -23,7 +27,8 @@ export default function Produtos() {
         { day: "Segunda a Sexta", time: "10:00 - 15:00" },
         { day: "Sábado", time: "10:00 - 15:00" },
         { day: "Domingo", time: "Fechado" }
-      ]
+      ],
+      menuImages: [morameyMenu1, morameyMenu2, morameyMenu3, morameyMenu4]
     },
     {
       id: "2",
