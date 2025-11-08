@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore os produtos e serviços dos empreendedores locais">
+    <title>Sabor do Bairro - Produtos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Sabor do Bairro</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quem-somos.html">Quem Somos</a></li>
+                <li><a href="produtos.html" class="active">Produtos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h2>Nossos Empreendedores</h2>
+            <p>Descubra produtos e serviços locais</p>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <div class="filters">
+                <button class="filter-btn active" data-category="Todos">Todos</button>
+                <button class="filter-btn" data-category="Restaurante">Restaurantes</button>
+                <button class="filter-btn" data-category="Confeitaria">Confeitarias</button>
+            </div>
+
+            <div class="business-grid" id="businessGrid">
+                <div class="business-card" data-category="Restaurante">
+                    <img src="../attached_assets/image_1762611886418.png" alt="Restaurante Moramay">
+                    <div class="business-content">
+                        <div class="business-header">
+                            <h3>Restaurante Moramay</h3>
+                            <span class="category-badge">Restaurante</span>
+                        </div>
+                        <p class="address">📍 Av. da Barreira Grande, 1844 - Vila Bancária, São Paulo</p>
+                        <p class="phone">📞 (11) 91148-8005</p>
+                        <div class="hours">
+                            <p><strong>Horário de Funcionamento:</strong></p>
+                            <p>Segunda a Sexta: 10:00 - 15:00</p>
+                            <p>Sábado: 10:00 - 15:00</p>
+                            <p>Domingo: Fechado</p>
+                        </div>
+                        <div class="menu-gallery">
+                            <h4>Destaques do Cardápio</h4>
+                            <div class="gallery-grid">
+                                <img src="../attached_assets/image_1762613113664.png" alt="Prato Moramay 1">
+                                <img src="../attached_assets/image_1762613139361.png" alt="Prato Moramay 2">
+                                <img src="../attached_assets/image_1762613150659.png" alt="Prato Moramay 3">
+                                <img src="../attached_assets/image_1762613194158.png" alt="Prato Moramay 4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="business-card" data-category="Confeitaria">
+                    <img src="../attached_assets/image_1762612170724.png" alt="Confeitaria Toque Doce">
+                    <div class="business-content">
+                        <div class="business-header">
+                            <h3>Confeitaria Toque Doce</h3>
+                            <span class="category-badge category-confeitaria">Confeitaria</span>
+                        </div>
+                        <p class="address">📍 Alameda dos Contadores, 80 - Vila Bancária, São Paulo</p>
+                        <p class="phone">📞 (11) 99478-2731</p>
+                        <div class="hours">
+                            <p><strong>Horário de Funcionamento:</strong></p>
+                            <p>Segunda a Sexta: 10:00 - 18:00</p>
+                            <p>Sábado: Fechado</p>
+                            <p>Domingo: Fechado</p>
+                        </div>
+                        <div class="menu-gallery">
+                            <h4>Destaques do Cardápio</h4>
+                            <div class="gallery-grid">
+                                <img src="../attached_assets/image_1762612903491.png" alt="Doce Toque Doce 1">
+                                <img src="../attached_assets/image_1762612927244.png" alt="Doce Toque Doce 2">
+                                <img src="../attached_assets/image_1762612944241.png" alt="Doce Toque Doce 3">
+                                <img src="../attached_assets/image_1762612965110.png" alt="Doce Toque Doce 4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sabor do Bairro. Todos os direitos reservados.</p>
+            <p>Apoiando pequenos empreendedores da Vila Bancária</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

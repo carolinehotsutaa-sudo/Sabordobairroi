@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato e faça parte do Sabor do Bairro">
+    <title>Sabor do Bairro - Contato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Sabor do Bairro</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quem-somos.html">Quem Somos</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p>Faça parte da nossa comunidade</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Seja um Parceiro</h3>
+                    <p>Se você é um pequeno empreendedor da Vila Bancária e quer fazer parte do <strong>Sabor do Bairro</strong>, preencha o formulário ao lado. Estamos ansiosos para conhecer seu negócio!</p>
+                    
+                    <div class="info-card">
+                        <h4>📧 Email</h4>
+                        <p>contato@sabordobairro.com.br</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4>📞 Telefone</h4>
+                        <p>(11) 99478-2731</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4>📍 Localização</h4>
+                        <p>Vila Bancária, São Paulo - SP</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nome do Negócio *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Categoria *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Selecione uma categoria</option>
+                                <option value="Restaurante">Restaurante</option>
+                                <option value="Confeitaria">Confeitaria</option>
+                                <option value="Padaria">Padaria</option>
+                                <option value="Artesanato">Artesanato</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact">Seu Nome *</label>
+                            <input type="text" id="contact" name="contact" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Endereço *</label>
+                            <input type="text" id="address" name="address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Conte-nos sobre seu negócio *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sabor do Bairro. Todos os direitos reservados.</p>
+            <p>Apoiando pequenos empreendedores da Vila Bancária</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
